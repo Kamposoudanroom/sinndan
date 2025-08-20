@@ -1,0 +1,121 @@
+/* リセットCSS */
+body, h1, h2, p, form, section, div, button, label {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', '游ゴシック', YuGothic, 'Meiryo UI', Meiryo, sans-serif;
+    line-height: 1.6;
+    background-color: #eef2f7;
+    color: #333;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #1a4d95;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1em;
+    color: #666;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border-left: 5px solid #1a4d95;
+}
+
+h2 {
+    color: #1a4d95;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+/* style.css を修正 */
+
+.question {
+    margin-bottom: 15px;
+    display: flex; /* 追加: ラベルを横に並べる */
+    flex-wrap: nowrap; /* 変更: スマホでも折り返さない */
+    justify-content: space-between; /* 変更: ラベルを均等に配置 */
+    align-items: center; /* 追加: 垂直方向を中央揃えに */
+}
+
+.question p {
+    font-weight: bold;
+    color: #555;
+    flex-basis: 100%; /* p要素を1行に表示 */
+    margin-bottom: 10px;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2em;
+    color: #fff;
+    background-color: #1a4d95;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #153b75;
+}
+
+#chart-container {
+    margin-top: 40px;
+    text-align: center;
+}
+
+#chart-container h2 {
+    color: #1a4d95;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+canvas {
+    max-width: 100%;
+    height: auto;
+}
